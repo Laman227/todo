@@ -1,0 +1,60 @@
+body{
+  height: 100vh;
+background: #2A7B9B;
+background: linear-gradient(178deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+display: flex;
+align-items: center;
+justify-content: center;
+}
+h1{
+  text-align: center;
+    color: white;
+  font-size: 40px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.texts{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 5px;
+  box-shadow: 0 0 10px #333;
+  margin-top: 15px;
+  border-radius: 5px;
+  p{
+    color: white;
+  }
+}
+.delbtn{
+  background: transparent;
+  border: none;
+  color: red;
+  cursor: pointer;
+  font-size: 20px;
+}
+.updatebtn{
+    background: transparent;
+  border: none;
+  color: orange;
+  cursor: pointer;
+  font-size: 20px;
+}
+.btns{
+  display: flex;
+  align-items: center;
+}
+input{
+  background-color: #ffffff3f ;
+  outline: none;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 20px;
+}
+.addbtn{
+  font-size: 20px;
+  background-color: rgb(4, 4, 44);
+  color: white;
+  border-radius: 50%;
+  border: none;
+  margin-left: 20px;
+  cursor: pointer;
+}
